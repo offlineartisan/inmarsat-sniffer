@@ -145,7 +145,7 @@ else()
     message(STATUS "SIMD: scalar only (unrecognised platform)")
 endif()
 
-# Vendored libcorrect (BSD 3-clause, github.com/quiet/libcorrect)
+# Vendored libcorrect (BSD 3-clause, synced from offlineartisan/libcorrect reap/opt @ e1be46a)
 # Used by JAERO's AeroL Viterbi + Reed-Solomon decoder
 set(LIBCORRECT_DIR ${PROJECT_SOURCE_DIR}/jaero_dsp/libcorrect)
 file(GLOB LIBCORRECT_SOURCES
